@@ -1,0 +1,5 @@
+# Set default file permissions to 644/755
+umask 022
+
+# Enable vi-mode line editing in bash
+set -o vi
