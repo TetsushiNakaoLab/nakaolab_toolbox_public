@@ -3,3 +3,5 @@ umask 022
 
 # Enable vi-mode line editing in bash
 set -o vi
+
+alias gs="gsutil -u $GOOGLE_PROJECT"
